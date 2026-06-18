@@ -1,0 +1,44 @@
+﻿  raylib_game.c
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\raylib_game.c(26,12): error C2061: syntax error: identifier 'currentScreen'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\raylib_game.c(26,12): error C2059: syntax error: ';'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\raylib_game.c(26,26): error C2513: ' ': no variable declared before '='
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\raylib_game.c(26,28): error C2065: 'LOGO': undeclared identifier
+  screen_ending.c
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(56,19): error C2065: 'fxCoin': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(56,19): error C2440: 'function': cannot convert from 'int' to 'Sound'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(56,19): warning C4024: 'PlaySound': different types for formal and actual parameter 1
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,16): error C2065: 'font': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,16): error C2440: 'function': cannot convert from 'int' to 'Font'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,16): warning C4024: 'DrawTextEx': different types for formal and actual parameter 1
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,44): error C2065: 'font': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,49): error C2224: left of '.baseSize' must have struct/union type
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,67): error C2440: 'function': cannot convert from 'Color' to 'float'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,67): warning C4024: 'DrawTextEx': different types for formal and actual parameter 5
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_ending.c(67,5): error C2198: 'void DrawTextEx(Font,const char *,Vector2,float,float,Color)': too few arguments for call
+  screen_gameplay.c
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(56,19): error C2065: 'fxCoin': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(56,19): error C2440: 'function': cannot convert from 'int' to 'Sound'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(56,19): warning C4024: 'PlaySound': different types for formal and actual parameter 1
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,16): error C2065: 'font': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,16): error C2440: 'function': cannot convert from 'int' to 'Font'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,16): warning C4024: 'DrawTextEx': different types for formal and actual parameter 1
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,46): error C2065: 'font': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,51): error C2224: left of '.baseSize' must have struct/union type
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,69): error C2440: 'function': cannot convert from 'Color' to 'float'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,69): warning C4024: 'DrawTextEx': different types for formal and actual parameter 5
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_gameplay.c(66,5): error C2198: 'void DrawTextEx(Font,const char *,Vector2,float,float,Color)': too few arguments for call
+  screen_logo.c
+  screen_options.c
+  screen_title.c
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(57,19): error C2065: 'fxCoin': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(57,19): error C2440: 'function': cannot convert from 'int' to 'Sound'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(57,19): warning C4024: 'PlaySound': different types for formal and actual parameter 1
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,16): error C2065: 'font': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,16): error C2440: 'function': cannot convert from 'int' to 'Font'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,16): warning C4024: 'DrawTextEx': different types for formal and actual parameter 1
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,43): error C2065: 'font': undeclared identifier
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,48): error C2224: left of '.baseSize' must have struct/union type
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,66): error C2440: 'function': cannot convert from 'Color' to 'float'
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,66): warning C4024: 'DrawTextEx': different types for formal and actual parameter 5
+C:\Users\Iisak\Downloads\raylib-game-template-main\src\screen_title.c(67,5): error C2198: 'void DrawTextEx(Font,const char *,Vector2,float,float,Color)': too few arguments for call
+  Generating Code...
